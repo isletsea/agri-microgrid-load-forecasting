@@ -123,4 +123,4 @@ docs/
 
 ## License
 
-MIT — see `LICENSE`. Add your name before publishing.
+MIT © 2026 Yihan Yu — see `LICENSE`.
