@@ -1,0 +1,8 @@
+# Core (demo_quick.py, data_fusion.py, physics_model.py)
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+
+# Full learning pipeline (src/hybrid_pipeline.py)
+torch>=2.0
+scikit-learn>=1.3

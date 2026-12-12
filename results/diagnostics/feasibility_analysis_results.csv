@@ -1,0 +1,2 @@
+accuracy_score,uncertainty_score,physical_performance_score,overall_feasibility_score,feasibility_grade,suggestions,r2_score,rmse,mae,mape,zero_load_accuracy,coverage,interval_width,calibration_error,rmse_improvement,mae_improvement
+49.200568215036924,0,38.302810121079474,50,不可行，需要重大改进,不确定性量化效果不佳，建议调整Dropout率或使用贝叶斯方法; 混合模型性能不如物理模型，建议检查数据质量或模型架构,0.9840113643007385,0.0018338693463628942,0.0012966782996663582,1854689.325465668,1.0,0.0,7.650012088341791e-10,0.95,-11.697189878920526,-23.7523874075287
